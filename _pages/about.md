@@ -7,12 +7,13 @@ redirect_from:
   - /about.html
 ---
 
-I am a Ph.D. candidate in the [Department of Management Science and Engineering](https://msande.stanford.edu/) at the [Stanford University](https://www.stanford.edu/). Before joining Stanford, I was a Ph.D. student in the [Department of Finance and Risk Engineering](https://engineering.nyu.edu/academics/departments/finance-and-risk-engineering) at the [New York University](https://www.nyu.edu/) from Sep 2024 - Aug 2025 and in the [Epstein Department of Industrial and Systems Engineering](https://ise.usc.edu/) at the [University of Southern California](https://usc.edu/) from Aug 2021 - Aug 2024. I am fortunate to be co-advised by Prof. [Renyuan Xu](https://renyuanxu.github.io/index.html) (Stanford) and Prof. [Meisam Razaviyayn](https://sites.usc.edu/razaviyayn/) (USC). I obtained my B.S. in Mathematics from [The Chinese University of Hong Kong, Shenzhen](https://cuhk.edu.cn/), where I was advised by Prof. [Zizhuo Wang](https://mypage.cuhk.edu.cn/academics/wangzizhuo/). Please find my [CV](./files/CV_Yinbin_Han_10252026.pdf) here. 
+I am a Ph.D. candidate in the [Department of Management Science and Engineering](https://msande.stanford.edu/) at the [Stanford University](https://www.stanford.edu/). Before joining Stanford, I was a Ph.D. student in the [Department of Finance and Risk Engineering](https://engineering.nyu.edu/academics/departments/finance-and-risk-engineering) at the [New York University](https://www.nyu.edu/) from Sep 2024 - Aug 2025 and in the [Epstein Department of Industrial and Systems Engineering](https://ise.usc.edu/) at the [University of Southern California](https://usc.edu/) from Aug 2021 - Aug 2024. I am fortunate to be co-advised by Prof. [Renyuan Xu](https://renyuanxu.github.io/index.html) (Stanford) and Prof. [Meisam Razaviyayn](https://sites.usc.edu/razaviyayn/) (USC). I obtained my B.S. in Mathematics from [The Chinese University of Hong Kong, Shenzhen](https://cuhk.edu.cn/), where I was advised by Prof. [Zizhuo Wang](https://mypage.cuhk.edu.cn/academics/wangzizhuo/). Please find my [CV](./files/CV_Yinbin_Han_11032026.pdf) here. 
 
 **I am on the 2026-27 academic job market.**
 {:.job-market}
 
 ## News
+* 11/26: Our paper [Diffusion Models for Adaptive Sequential Data Generation](https://arxiv.org/abs/2606.06007) wins the 2026 INFORMS Finance Section Best Student Paper Award. <span class="milestone-celebrate" role="button" tabindex="0" title="Celebrate again!">🎉</span>
 * 11/26: At the [INFORMS Annual Meeting](https://meetings.informs.org/wordpress/annual/) in San Francisco, I will co-chair the session Transport-based Generative AI (SB49, Nov 1), present [Diffusion Models for Adaptive Sequential Data Generation](https://arxiv.org/abs/2606.06007) in the Finance Section Best Student Paper finalist session (MA47, Nov 2), and present my research on generative diffusion models for decision-making in the Job Market Showcase (TB28, Nov 3).
 * 10/26: Our paper [Diffusion Models for Dynamic Volatility Surface Generation and Data-Driven Hedging](https://arxiv.org/abs/2609.13402) is accepted by ICAIF 2026 (7th ACM International Conference on AI in Finance), Milan, Nov 14 - 17.
 * 09/26: Our paper [Diffusion Models for Adaptive Sequential Data Generation](https://arxiv.org/abs/2606.06007) is selected as a finalist for the 2026 INFORMS Finance Section Best Student Paper Award.
@@ -178,15 +179,16 @@ I am a Ph.D. candidate in the [Department of Management Science and Engineering]
     requestAnimationFrame(frame);
   }
   function init() {
-    var el = document.querySelector('.milestone-celebrate');
-    if (!el || reduce) return;
-    function celebrate() {
-      var r = el.getBoundingClientRect();
-      fireConfetti({ x: r.left + r.width / 2, y: r.top + r.height / 2 });
-    }
-    el.addEventListener('click', celebrate);
-    el.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); celebrate(); }
+    if (reduce) return;
+    document.querySelectorAll('.milestone-celebrate').forEach(function (el) {
+      function celebrate() {
+        var r = el.getBoundingClientRect();
+        fireConfetti({ x: r.left + r.width / 2, y: r.top + r.height / 2 });
+      }
+      el.addEventListener('click', celebrate);
+      el.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); celebrate(); }
+      });
     });
   }
   if (document.readyState === 'loading') {

@@ -14,7 +14,7 @@ I have broad research interests in optimization, applied probability, statistics
 ## Working Papers and Preprints
 
 * Haoyang Cao, Minshuo Chen, **Yinbin Han**, and Renyuan Xu. [Diffusion Models for Adaptive Sequential Data Generation](https://arxiv.org/abs/2606.06007). Revision at *Operations Research*, 2026. <a href="https://github.com/yinbinhan/adapted_diffusion_model"><i class="fab fa-fw fa-github" aria-hidden="true"></i> Code</a>
-    * Finalist, *2026 INFORMS Finance Section Best Student Paper*.
+    * Winner, *2026 INFORMS Finance Section Best Student Paper*.
     * Short version accepted by *NeurIPS Workshop  MLxOR*, 2025.
 * **Yinbin Han** and Meisam Razaviyayn. [CREAM: A Smoothed Augmented Lagrangian Method for Stochastic Nonconvex Optimization with Robust Constraints](). Submitted to *SIAM Journal on Optimization*, 2026.
     * Short version accepted by  *NeurIPS Workshop  on Constrained Optimization for Machine Learning*, 2025.
