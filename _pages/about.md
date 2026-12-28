@@ -13,6 +13,7 @@ I am a Ph.D. candidate in the [Department of Management Science and Engineering]
 {:.job-market}
 
 ## News
+* 12/26: Our preprint [CREAM: A Smoothed Augmented Lagrangian Method for Stochastic Nonconvex Optimization with Robust Constraints](https://arxiv.org/abs/2612.30213) is available online.
 * 11/26: Our paper [Diffusion Models for Adaptive Sequential Data Generation](https://arxiv.org/abs/2606.06007) wins the 2026 INFORMS Finance Section Best Student Paper Award. <span class="milestone-celebrate" role="button" tabindex="0" title="Celebrate again!">🎉</span>
 * 11/26: At the [INFORMS Annual Meeting](https://meetings.informs.org/wordpress/annual/) in San Francisco, I will co-chair the session Transport-based Generative AI (SB49, Nov 1), present [Diffusion Models for Adaptive Sequential Data Generation](https://arxiv.org/abs/2606.06007) in the Finance Section Best Student Paper finalist session (MA47, Nov 2), and present my research on generative diffusion models for decision-making in the Job Market Showcase (TB28, Nov 3).
 * 10/26: Our paper [Diffusion Models for Dynamic Volatility Surface Generation and Data-Driven Hedging](https://arxiv.org/abs/2609.13402) is accepted by ICAIF 2026 (7th ACM International Conference on AI in Finance), Milan, Nov 14 - 17.
